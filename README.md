@@ -1,8 +1,8 @@
 # OTTO Multi-Objective Recommender System
 
-[![Watch the video]([https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID](https://youtu.be/vqtqfPH48N4))
+[![Watch the video](https://img.youtube.com/vi/vqtqfPH48N4/maxresdefault.jpg)](https://www.youtube.com/watch?v=vqtqfPH48N4)
 
-> 🎥 **Video walkthrough:** [https://www.youtube.com/watch?v=YOUR_VIDEO_ID](https://youtu.be/vqtqfPH48N4)
+> 🎥 **Video walkthrough:** [Watch on YouTube](https://youtu.be/vqtqfPH48N4)
 
 ---
 
